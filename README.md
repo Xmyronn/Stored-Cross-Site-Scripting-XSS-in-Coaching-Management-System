@@ -118,7 +118,7 @@ Severity: CRITICAL
 
 ## Recommendation
 
-* Sanitize and validate all user inputs
+* Sanitize and validate all user inputs.
 * Encode output using functions like htmlspecialchars() in PHP
 * Set HttpOnly and Secure flags on session cookies
 * Implement Content Security Policy (CSP)
